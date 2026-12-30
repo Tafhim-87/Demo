@@ -83,6 +83,21 @@ section[id],footer[id]{scroll-margin-top:20px}
 }
 @keyframes journeyDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes nodePop{0%{opacity:0;transform:scale(.3)}14%,100%{opacity:1;transform:scale(1)}}
+/* Skeleton loading screens (shimmer placeholders matching real layout) */
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skel{position:relative;overflow:hidden;background:#e2eae3;border-radius:8px;display:block}
+.skel::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,#ffffff8c,transparent);animation:skelShimmer 1.5s ease-in-out infinite}
+@keyframes skelShimmer{to{transform:translateX(100%)}}
+.skelOnDark{background:#ffffff1f}
+.skelOnDark::after{background:linear-gradient(90deg,transparent,#ffffff2e,transparent)}
+.skelLine{height:14px;margin-bottom:10px}
+.skelTitleLine{height:30px;margin-bottom:14px}
+.skelInput{height:42px;margin-bottom:14px}
+.skelBtn{height:44px;border-radius:9px}
+.skelIcon{width:44px;height:44px;border-radius:12px;flex-shrink:0}
+.skelBanner{height:175px;border-radius:0}
+.skelArch{aspect-ratio:480/400;border:2px dashed #c7ae6859;border-radius:50% 50% 12px 12px/34% 34% 12px 12px}
+.skelSideRow{height:38px;margin:0 6px 8px}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto!important}
  .motionHome *, .motionHome *::before,.motionHome *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -97,4 +112,5 @@ section[id],footer[id]{scroll-margin-top:20px}
  .journeyNode,.journeyArrow{opacity:1!important;transform:none!important;transition:none!important}
  .particle,.svgGlow{animation:none!important}
  .svgGlow{opacity:.12!important}
+ .skel::after{animation:none!important}
 }

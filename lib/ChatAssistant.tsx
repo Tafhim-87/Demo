@@ -44,6 +44,6 @@ export function ChatSettings(){
  const [form,F]=useState({enabled:true,welcome:'',instructions:''}),[status,S]=useState(''),[loaded,L]=useState(false);
  useEffect(()=>{request('admin/chat-settings').then(x=>{F(x);L(true)}).catch(e=>S(e.message))},[]);
  async function save(e:React.FormEvent){e.preventDefault();try{await request('admin/chat-settings','POST',form);S('Chat settings saved')}catch(e:any){S(e.message)}}
- if(!loaded)return <p>{status||'Loading settings…'}</p>;
+ if(!loaded)return status?<p>{status}</p>:<div role="status" aria-busy="true" aria-label="Loading settings"><span className="skel skelLine" style={{width:'72%'}}/><span className="skel skelLine" style={{width:'55%'}}/><span className="skel skelBtn" style={{width:140,marginTop:10}}/></div>;
  return <form onSubmit={save}><label><input type="checkbox" checked={form.enabled} onChange={e=>F({...form,enabled:e.target.checked})}/> Enable public chatbot</label><label>Welcome message<input required maxLength={300} value={form.welcome} onChange={e=>F({...form,welcome:e.target.value})}/></label><label>Additional guidance<textarea maxLength={1500} value={form.instructions} onChange={e=>F({...form,instructions:e.target.value})}/></label><button className="primary">Save settings</button>{status&&<p role="status">{status}</p>}</form>
 }
