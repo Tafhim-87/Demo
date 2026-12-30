@@ -1,10 +1,10 @@
 # IIOI LMS demonstration
 
-A separate local Next.js learning management demo with persistent SQLite storage.
+A Next.js learning management demo with SQLite locally and MongoDB on Vercel.
 
 ## Setup
 
-Use Node.js 26 or newer. Run `npm install`, then `npm run dev` and open http://localhost:3000. Copy .env.example to .env.local to customize settings. The database is created and seeded on first access in .data. Stop the server and remove .data to reset the demo.
+Use Node.js 22.24 or newer (Node.js 24 recommended). Run `npm install`, then `npm run dev` and open http://localhost:3000. Copy .env.example to .env.local to customize settings. The database is created and seeded on first access in .data. Stop the server and remove .data to reset the demo.
 
 ## Demo login
 
@@ -16,7 +16,7 @@ Teacher: teacher@iioi.demo / DemoTeacher2026!
 
 These are public demo credentials. Set DEMO_PASSWORD before initial seeding to override them. Existing accounts are unchanged.
 
-Run `npm test` for the isolated workflow test and `npm run build` for production compilation. Run `npm start` after building. Deployment requires a persistent writable disk, HTTPS and COOKIE_SECURE=true. This demo is intended for a controlled environment.
+Run `npm test` for the isolated workflow test and `npm run build` for production compilation. Run `npm start` after building. For deployment, use MongoDB and HTTPS with COOKIE_SECURE=true. This demo is intended for a controlled environment.
 
 ## Chatbot
 
@@ -39,3 +39,30 @@ sessions for the seeded demo accounts. Set `DEMO_MODE=false` to require
 credentials. Production builds disable one-click access by default. Set
 `DEMO_MODE=true` only for a private demonstration environment.
 # Demo
+
+## Deploy on Vercel with MongoDB Atlas
+
+1. Create an Atlas database user with read/write access to the chosen database.
+2. In Atlas Network Access, allow connections from your deployment's egress
+   addresses. If using 0.0.0.0/0 for a demo, use a strong database password and
+   restrict database-user privileges. Prefer a private network or fixed egress
+   where available.
+3. In Vercel Project Settings → Environment Variables, set
+   `MONGODB_URI` to the Atlas connection string and optionally
+   `MONGODB_DB=iioi_lms`. Use Node.js 24 or another supported version at least
+   22.24.
+4. For a **private demo only**, set `DEMO_MODE=true` to enable one-click admin
+   and student access. Anyone reaching that deployment can enter the admin
+   account. Protect the deployment with Vercel Deployment Protection.
+   For a public deployment leave demo mode off and set a strong unique
+   `DEMO_PASSWORD` before the first seed.
+5. Redeploy after changing environment variables. The first API request seeds
+   the MongoDB database. Local SQLite data is not automatically transferred. If DEMO_PASSWORD is set before seeding, it becomes the password for all seeded demo accounts.
+
+MongoDB is selected whenever `MONGODB_URI` is set. Vercel requires it and never
+falls back to a filesystem database. Local development without the variable
+continues to use SQLite. Keep the URI and passwords out of source control.
+
+Run `MONGODB_URI=... npm run test:mongo` against a test server to exercise the
+MongoDB workflow in a randomly named temporary database. The test drops only
+that temporary database afterward.

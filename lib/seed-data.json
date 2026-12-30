@@ -1,0 +1,1097 @@
+{
+  "users": [
+    {
+      "id": "776d4147861b9ca266c45b13",
+      "email": "admin@iioi.demo",
+      "role": "admin",
+      "name": "Institute Admin"
+    },
+    {
+      "id": "b4330cb1e8bdfee139af0c09",
+      "email": "student@iioi.demo",
+      "role": "student",
+      "name": "Abdullah Rahman"
+    },
+    {
+      "id": "46f21486273831b60bc13db0",
+      "email": "teacher@iioi.demo",
+      "role": "teacher",
+      "name": "Muhammad Hasan"
+    },
+    {
+      "id": "bf6d44f6706860902c44aff3",
+      "email": "ayesha@example.test",
+      "role": "student",
+      "name": "Ayesha Ahmed"
+    },
+    {
+      "id": "08bf93d48cc86e8ef2147479",
+      "email": "fatima@example.test",
+      "role": "student",
+      "name": "Fatima Ahmed"
+    },
+    {
+      "id": "e04342e0f8d947afe09f246b",
+      "email": "mahmud@example.test",
+      "role": "student",
+      "name": "Mahmud Ahmed"
+    },
+    {
+      "id": "1627c8706d9cabde08746328",
+      "email": "yusuf@example.test",
+      "role": "student",
+      "name": "Yusuf Ahmed"
+    },
+    {
+      "id": "1d891d66fcf9e8ce8a1e0916",
+      "email": "maryam@example.test",
+      "role": "student",
+      "name": "Maryam Ahmed"
+    },
+    {
+      "id": "c0c73101330edad32c1d3456",
+      "email": "naim@example.test",
+      "role": "student",
+      "name": "Naim Ahmed"
+    },
+    {
+      "id": "fb08c3f2d6391a322e3bcfa6",
+      "email": "hafsa@example.test",
+      "role": "student",
+      "name": "Hafsa Ahmed"
+    },
+    {
+      "id": "1f27841a62847a7441a7fdbf",
+      "email": "imran@example.test",
+      "role": "student",
+      "name": "Imran Ahmed"
+    },
+    {
+      "id": "983d4533c70da3f55ea2b1d2",
+      "email": "sadia@example.test",
+      "role": "student",
+      "name": "Sadia Ahmed"
+    },
+    {
+      "id": "ebf59af4a12dc5423e10a4c4",
+      "email": "rafi@example.test",
+      "role": "student",
+      "name": "Rafi Ahmed"
+    },
+    {
+      "id": "ea09a4c03b78245f793af5f9",
+      "email": "sumaiya@example.test",
+      "role": "student",
+      "name": "Sumaiya Ahmed"
+    }
+  ],
+  "records": [
+    {
+      "kind": "teachers",
+      "body": {
+        "id": "t0",
+        "name": "Shaikh Abdul Malek Azhari",
+        "qualification": "Quran & Islamic Studies"
+      }
+    },
+    {
+      "kind": "teachers",
+      "body": {
+        "id": "t1",
+        "name": "Ustadh Mahmud Hasan",
+        "qualification": "Arabic Language"
+      }
+    },
+    {
+      "kind": "teachers",
+      "body": {
+        "id": "t2",
+        "name": "Hafez Abdullah Al Mamun",
+        "qualification": "Tajweed Specialist"
+      }
+    },
+    {
+      "kind": "teachers",
+      "body": {
+        "id": "t3",
+        "name": "Mufti Yusuf Ahmed",
+        "qualification": "Islamic Studies"
+      }
+    },
+    {
+      "kind": "teachers",
+      "body": {
+        "id": "t4",
+        "name": "Ustadh Naim Rahman",
+        "qualification": "Arabic Literature"
+      }
+    },
+    {
+      "kind": "courses",
+      "body": {
+        "id": "quran-learning-tajweed",
+        "title": "Quran Learning & Tajweed",
+        "bn": "কুরআন লার্নিং এন্ড তাজবীদ",
+        "category": "Quran",
+        "level": "Beginner",
+        "duration": "12 weeks",
+        "fee": 300,
+        "teacherId": "t0",
+        "published": true,
+        "banner": 0,
+        "description": "Build a strong foundation through guided lessons, practical exercises and regular mentor feedback.",
+        "objectives": "Understand the fundamentals\nPractice with guided exercises\nApply learning with confidence",
+        "syllabus": "Foundations\nGuided practice\nReview and assessment",
+        "schedule": "Friday · 8:00 PM"
+      }
+    },
+    {
+      "kind": "courses",
+      "body": {
+        "id": "quran-reading-practice",
+        "title": "Quran Reading & Tajweed Practice",
+        "bn": "কুরআন তিলাওয়াত অনুশীলন",
+        "category": "Quran",
+        "level": "Beginner",
+        "duration": "12 weeks",
+        "fee": 400,
+        "teacherId": "t1",
+        "published": true,
+        "banner": 1,
+        "description": "Build a strong foundation through guided lessons, practical exercises and regular mentor feedback.",
+        "objectives": "Understand the fundamentals\nPractice with guided exercises\nApply learning with confidence",
+        "syllabus": "Foundations\nGuided practice\nReview and assessment",
+        "schedule": "Friday · 8:00 PM"
+      }
+    },
+    {
+      "kind": "courses",
+      "body": {
+        "id": "quran-understanding",
+        "title": "Quran Understanding",
+        "bn": "কুরআন অনুধাবন",
+        "category": "Quran",
+        "level": "Beginner",
+        "duration": "12 weeks",
+        "fee": 500,
+        "teacherId": "t2",
+        "published": true,
+        "banner": 2,
+        "description": "Build a strong foundation through guided lessons, practical exercises and regular mentor feedback.",
+        "objectives": "Understand the fundamentals\nPractice with guided exercises\nApply learning with confidence",
+        "syllabus": "Foundations\nGuided practice\nReview and assessment",
+        "schedule": "Friday · 8:00 PM"
+      }
+    },
+    {
+      "kind": "courses",
+      "body": {
+        "id": "arabic-level-1",
+        "title": "Arabic Language Course — Level 1",
+        "bn": "আরবি ভাষা কোর্স",
+        "category": "Arabic",
+        "level": "Beginner",
+        "duration": "12 weeks",
+        "fee": 600,
+        "teacherId": "t3",
+        "published": true,
+        "banner": 3,
+        "description": "Build a strong foundation through guided lessons, practical exercises and regular mentor feedback.",
+        "objectives": "Understand the fundamentals\nPractice with guided exercises\nApply learning with confidence",
+        "syllabus": "Foundations\nGuided practice\nReview and assessment",
+        "schedule": "Friday · 8:00 PM"
+      }
+    },
+    {
+      "kind": "courses",
+      "body": {
+        "id": "arabic-level-2",
+        "title": "Arabic Language Course — Level 2",
+        "bn": "আরবি ভাষা কোর্স",
+        "category": "Arabic",
+        "level": "Intermediate",
+        "duration": "12 weeks",
+        "fee": 700,
+        "teacherId": "t4",
+        "published": true,
+        "banner": 4,
+        "description": "Build a strong foundation through guided lessons, practical exercises and regular mentor feedback.",
+        "objectives": "Understand the fundamentals\nPractice with guided exercises\nApply learning with confidence",
+        "syllabus": "Foundations\nGuided practice\nReview and assessment",
+        "schedule": "Friday · 8:00 PM"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c0-0",
+        "courseId": "quran-learning-tajweed",
+        "title": "Foundations",
+        "order": 0
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-0-0",
+        "chapterId": "c0-0",
+        "courseId": "quran-learning-tajweed",
+        "title": "Introduction · 1",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-0-1",
+        "chapterId": "c0-0",
+        "courseId": "quran-learning-tajweed",
+        "title": "Core principles · 1",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-0-2",
+        "chapterId": "c0-0",
+        "courseId": "quran-learning-tajweed",
+        "title": "Practice session · 1",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c0-1",
+        "courseId": "quran-learning-tajweed",
+        "title": "Guided practice",
+        "order": 1
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-1-0",
+        "chapterId": "c0-1",
+        "courseId": "quran-learning-tajweed",
+        "title": "Introduction · 2",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-1-1",
+        "chapterId": "c0-1",
+        "courseId": "quran-learning-tajweed",
+        "title": "Core principles · 2",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-1-2",
+        "chapterId": "c0-1",
+        "courseId": "quran-learning-tajweed",
+        "title": "Practice session · 2",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c0-2",
+        "courseId": "quran-learning-tajweed",
+        "title": "Review & application",
+        "order": 2
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-2-0",
+        "chapterId": "c0-2",
+        "courseId": "quran-learning-tajweed",
+        "title": "Introduction · 3",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-2-1",
+        "chapterId": "c0-2",
+        "courseId": "quran-learning-tajweed",
+        "title": "Core principles · 3",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l0-2-2",
+        "chapterId": "c0-2",
+        "courseId": "quran-learning-tajweed",
+        "title": "Practice session · 3",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c1-0",
+        "courseId": "quran-reading-practice",
+        "title": "Foundations",
+        "order": 0
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-0-0",
+        "chapterId": "c1-0",
+        "courseId": "quran-reading-practice",
+        "title": "Introduction · 1",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-0-1",
+        "chapterId": "c1-0",
+        "courseId": "quran-reading-practice",
+        "title": "Core principles · 1",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-0-2",
+        "chapterId": "c1-0",
+        "courseId": "quran-reading-practice",
+        "title": "Practice session · 1",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c1-1",
+        "courseId": "quran-reading-practice",
+        "title": "Guided practice",
+        "order": 1
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-1-0",
+        "chapterId": "c1-1",
+        "courseId": "quran-reading-practice",
+        "title": "Introduction · 2",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-1-1",
+        "chapterId": "c1-1",
+        "courseId": "quran-reading-practice",
+        "title": "Core principles · 2",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-1-2",
+        "chapterId": "c1-1",
+        "courseId": "quran-reading-practice",
+        "title": "Practice session · 2",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c1-2",
+        "courseId": "quran-reading-practice",
+        "title": "Review & application",
+        "order": 2
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-2-0",
+        "chapterId": "c1-2",
+        "courseId": "quran-reading-practice",
+        "title": "Introduction · 3",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-2-1",
+        "chapterId": "c1-2",
+        "courseId": "quran-reading-practice",
+        "title": "Core principles · 3",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l1-2-2",
+        "chapterId": "c1-2",
+        "courseId": "quran-reading-practice",
+        "title": "Practice session · 3",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c2-0",
+        "courseId": "quran-understanding",
+        "title": "Foundations",
+        "order": 0
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-0-0",
+        "chapterId": "c2-0",
+        "courseId": "quran-understanding",
+        "title": "Introduction · 1",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-0-1",
+        "chapterId": "c2-0",
+        "courseId": "quran-understanding",
+        "title": "Core principles · 1",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-0-2",
+        "chapterId": "c2-0",
+        "courseId": "quran-understanding",
+        "title": "Practice session · 1",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c2-1",
+        "courseId": "quran-understanding",
+        "title": "Guided practice",
+        "order": 1
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-1-0",
+        "chapterId": "c2-1",
+        "courseId": "quran-understanding",
+        "title": "Introduction · 2",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-1-1",
+        "chapterId": "c2-1",
+        "courseId": "quran-understanding",
+        "title": "Core principles · 2",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-1-2",
+        "chapterId": "c2-1",
+        "courseId": "quran-understanding",
+        "title": "Practice session · 2",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "chapters",
+      "body": {
+        "id": "c2-2",
+        "courseId": "quran-understanding",
+        "title": "Review & application",
+        "order": 2
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-2-0",
+        "chapterId": "c2-2",
+        "courseId": "quran-understanding",
+        "title": "Introduction · 3",
+        "order": 0,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-2-1",
+        "chapterId": "c2-2",
+        "courseId": "quran-understanding",
+        "title": "Core principles · 3",
+        "order": 1,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "lectures",
+      "body": {
+        "id": "l2-2-2",
+        "chapterId": "c2-2",
+        "courseId": "quran-understanding",
+        "title": "Practice session · 3",
+        "order": 2,
+        "published": true,
+        "video": "/sample.webm",
+        "notes": "Review the key principles and practice slowly before the next lesson.",
+        "material": "/study-notes.txt"
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1001",
+        "name": "Ayesha Rahman",
+        "email": "ayesha@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-learning-tajweed",
+        "status": "Pending",
+        "date": "2026-12-30T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1002",
+        "name": "Fatima Rahman",
+        "email": "fatima@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-reading-practice",
+        "status": "Pending",
+        "date": "2026-12-29T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1003",
+        "name": "Mahmud Rahman",
+        "email": "mahmud@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-understanding",
+        "status": "Pending",
+        "date": "2026-12-28T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1004",
+        "name": "Yusuf Rahman",
+        "email": "yusuf@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "arabic-level-1",
+        "status": "Pending",
+        "date": "2026-12-27T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1005",
+        "name": "Maryam Rahman",
+        "email": "maryam@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "arabic-level-2",
+        "status": "Pending",
+        "date": "2026-12-26T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1006",
+        "name": "Naim Rahman",
+        "email": "naim@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-learning-tajweed",
+        "status": "Approved",
+        "date": "2026-12-25T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1007",
+        "name": "Hafsa Rahman",
+        "email": "hafsa@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-reading-practice",
+        "status": "Approved",
+        "date": "2026-12-24T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1008",
+        "name": "Imran Rahman",
+        "email": "imran@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "quran-understanding",
+        "status": "Under Review",
+        "date": "2026-12-23T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "applications",
+      "body": {
+        "id": "IIOI-1009",
+        "name": "Sadia Rahman",
+        "email": "sadia@example.test",
+        "mobile": "01700000000",
+        "father": "Demo Father",
+        "mother": "Demo Mother",
+        "address": "Dhaka",
+        "background": "Secondary",
+        "courseId": "arabic-level-1",
+        "status": "Under Review",
+        "date": "2026-12-22T19:11:25.122Z",
+        "notes": ""
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl0",
+        "name": "Admission Application Received",
+        "subject": "Admission Application Received",
+        "body": "Assalamu Alaikum {{student_name}}, Admission Application Received for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.122Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule0",
+        "name": "Admission Application Received",
+        "trigger": "application_received",
+        "templateId": "tpl0",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl1",
+        "name": "Admission Approved",
+        "subject": "Admission Approved",
+        "body": "Assalamu Alaikum {{student_name}}, Admission Approved for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule1",
+        "name": "Admission Approved",
+        "trigger": "admission_approved",
+        "templateId": "tpl1",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl2",
+        "name": "Admission Rejected",
+        "subject": "Admission Rejected",
+        "body": "Assalamu Alaikum {{student_name}}, Admission Rejected for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule2",
+        "name": "Admission Rejected",
+        "trigger": "admission_rejected",
+        "templateId": "tpl2",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl3",
+        "name": "Student Account Created",
+        "subject": "Student Account Created",
+        "body": "Assalamu Alaikum {{student_name}}, Student Account Created for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule3",
+        "name": "Student Account Created",
+        "trigger": "account_created",
+        "templateId": "tpl3",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl4",
+        "name": "New Lecture Published",
+        "subject": "New Lecture Published",
+        "body": "Assalamu Alaikum {{student_name}}, New Lecture Published for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule4",
+        "name": "New Lecture Published",
+        "trigger": "lecture_published",
+        "templateId": "tpl4",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl5",
+        "name": "New Course Announcement",
+        "subject": "New Course Announcement",
+        "body": "Assalamu Alaikum {{student_name}}, New Course Announcement for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule5",
+        "name": "New Course Announcement",
+        "trigger": "course_announced",
+        "templateId": "tpl5",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl6",
+        "name": "Course Reminder",
+        "subject": "Course Reminder",
+        "body": "Assalamu Alaikum {{student_name}}, Course Reminder for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule6",
+        "name": "Course Reminder",
+        "trigger": "course_reminder",
+        "templateId": "tpl6",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "templates",
+      "body": {
+        "id": "tpl7",
+        "name": "Course Completion",
+        "subject": "Course Completion",
+        "body": "Assalamu Alaikum {{student_name}}, Course Completion for {{course_name}}. — {{institute_name}}",
+        "channel": "Website",
+        "enabled": true,
+        "updated": "2026-12-30T19:11:25.123Z"
+      }
+    },
+    {
+      "kind": "rules",
+      "body": {
+        "id": "rule7",
+        "name": "Course Completion",
+        "trigger": "course_completed",
+        "templateId": "tpl7",
+        "channel": "Website",
+        "enabled": true
+      }
+    },
+    {
+      "kind": "deliveries",
+      "body": {
+        "subject": "Welcome to your learning space",
+        "body": "Your Quran Learning & Tajweed course is ready.",
+        "channel": "Website",
+        "status": "Delivered",
+        "userId": "b4330cb1e8bdfee139af0c09",
+        "date": "2026-12-30T19:11:25.123Z",
+        "id": "842e450fc7c0846bdba8ad1a"
+      }
+    }
+  ],
+  "enrollments": [
+    {
+      "user_id": "b4330cb1e8bdfee139af0c09",
+      "course_id": "quran-learning-tajweed"
+    },
+    {
+      "user_id": "bf6d44f6706860902c44aff3",
+      "course_id": "quran-learning-tajweed"
+    },
+    {
+      "user_id": "08bf93d48cc86e8ef2147479",
+      "course_id": "quran-reading-practice"
+    },
+    {
+      "user_id": "e04342e0f8d947afe09f246b",
+      "course_id": "quran-understanding"
+    },
+    {
+      "user_id": "1627c8706d9cabde08746328",
+      "course_id": "arabic-level-1"
+    },
+    {
+      "user_id": "1d891d66fcf9e8ce8a1e0916",
+      "course_id": "arabic-level-2"
+    },
+    {
+      "user_id": "c0c73101330edad32c1d3456",
+      "course_id": "quran-learning-tajweed"
+    },
+    {
+      "user_id": "fb08c3f2d6391a322e3bcfa6",
+      "course_id": "quran-reading-practice"
+    },
+    {
+      "user_id": "1f27841a62847a7441a7fdbf",
+      "course_id": "quran-understanding"
+    },
+    {
+      "user_id": "983d4533c70da3f55ea2b1d2",
+      "course_id": "arabic-level-1"
+    },
+    {
+      "user_id": "ebf59af4a12dc5423e10a4c4",
+      "course_id": "arabic-level-2"
+    },
+    {
+      "user_id": "ea09a4c03b78245f793af5f9",
+      "course_id": "quran-learning-tajweed"
+    }
+  ],
+  "completions": [
+    {
+      "user_id": "b4330cb1e8bdfee139af0c09",
+      "lecture_id": "l0-0-0"
+    },
+    {
+      "user_id": "b4330cb1e8bdfee139af0c09",
+      "lecture_id": "l0-0-1"
+    },
+    {
+      "user_id": "b4330cb1e8bdfee139af0c09",
+      "lecture_id": "l0-0-2"
+    }
+  ]
+}

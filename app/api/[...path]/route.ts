@@ -13,7 +13,7 @@ async function runUnsafe(req:NextRequest,{params}:{params:Promise<{path:string[]
  }
  let body={};if(req.method!=='GET'&&req.method!=='DELETE'){try{let raw=await req.text();if(raw.length>3000000)return NextResponse.json({error:'Request too large'},{status:413});body=raw?JSON.parse(raw):{}}catch{return NextResponse.json({error:'Invalid JSON'},{status:400})}}
  const {handle}=require('../../../lib/service.cjs');
- const r=handle(req.method,path.join('/'),body,req.cookies.get('iioi_session')?.value);
+ const r=await handle(req.method,path.join('/'),body,req.cookies.get('iioi_session')?.value);
  if(r.file)return new NextResponse(new Uint8Array(r.file),{headers:{'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="study-material.pdf"','Cache-Control':'private, no-store'}});
  const res=NextResponse.json(r.body,{status:r.status||200,headers:{'Cache-Control':'no-store'}});
  if(r.token||r.clear)res.cookies.set('iioi_session',r.token||'',{httpOnly:true,sameSite:'lax',secure:process.env.COOKIE_SECURE==='true',path:'/',maxAge:r.clear?0:86400});
@@ -24,9 +24,11 @@ async function run(req:NextRequest,context:{params:Promise<{path:string[]}>}){
  catch(error){
   const {path}=await context.params;
   console.error('IIOI API request failed',req.method,path.join('/'),error);
-  const detail=process.env.NODE_ENV==='development'&&error instanceof Error
-   ? 'Development error: '+error.message
-   : 'Server error. Check the server log.';
+  const detail=error instanceof Error && (error as Error & {code?:string}).code==='IIOI_CONFIG'
+   ? error.message
+   : process.env.NODE_ENV==='development'&&error instanceof Error
+    ? 'Development error: '+error.message
+    : 'Server error. Check the server log.';
   return NextResponse.json({error:detail},{status:500,headers:{'Cache-Control':'no-store'}})
  }
 }

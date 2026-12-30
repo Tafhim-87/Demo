@@ -1,3 +1,6 @@
 # Decisions
 
-SQLite provides a self-contained persistent demo with no external service. Node built-in scrypt protects passwords. A single server instance is recommended. External delivery adapters are represented by simulated delivery records. Demo content and artwork are original placeholders.
+MongoDB provides shared persistent storage on Vercel. SQLite remains available
+for local development without an external service. Vercel requires MongoDB
+and never falls back to a local file. Node scrypt protects passwords. External
+message delivery is simulated. Demo content and artwork are placeholders.

@@ -4,7 +4,7 @@ export const dynamic='force-dynamic';
 const limits=new Map<string,{count:number,until:number}>();
 export async function GET(){
  try{
-  const {settings}=require('../../../lib/chat.cjs');const cfg=settings();
+  const {settings}=require('../../../lib/chat.cjs');const cfg=await settings();
   return NextResponse.json({enabled:cfg.enabled,welcome:cfg.welcome,provider:process.env.OPENAI_API_KEY?'openai':'demo'},{headers:{'Cache-Control':'no-store'}});
  }catch(error){console.error('Chat configuration failed',error);return NextResponse.json({error:'Chat unavailable'},{status:500})}
 }

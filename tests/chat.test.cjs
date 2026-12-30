@@ -8,10 +8,10 @@ test('public demo chat, protected drafting, and chatbot settings',async()=>{
  let r=await reply({mode:'public',messages:[message]});
  assert.equal(r.provider,'demo');assert.match(r.reply,/Quran Learning/);
  assert.equal((await reply({mode:'admin',messages:[message]})).status,403);
- const token=handle('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!'}).token;
+ const token=(await handle('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!'})).token;
  r=await reply({mode:'admin',messages:[{role:'user',content:'Draft admission approval'}]},token);
  assert.match(r.reply,/{{student_name}}/);
- assert.equal(handle('POST','admin/chat-settings',{enabled:false,welcome:'Welcome',instructions:''},token).body.enabled,false);
+ assert.equal((await handle('POST','admin/chat-settings',{enabled:false,welcome:'Welcome',instructions:''},token)).body.enabled,false);
  assert.equal((await reply({mode:'public',messages:[message]})).status,403);
 });
 test('configured provider sends a bounded Responses API request',async()=>{
@@ -22,7 +22,7 @@ test('configured provider sends a bounded Responses API request',async()=>{
   return {ok:true,json:async()=>({output:[{content:[{type:'output_text',text:'A draft message'}]}]})};
  };
  try{
-  const token=handle('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!'}).token;
+  const token=(await handle('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!'})).token;
   const r=await reply({mode:'admin',messages:[{role:'user',content:'Draft a reminder'}]},token);
   assert.equal(r.provider,'openai');assert.equal(r.reply,'A draft message');
  }finally{global.fetch=original;delete process.env.OPENAI_API_KEY}
