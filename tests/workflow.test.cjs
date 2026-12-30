@@ -1,0 +1,24 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+process.env.DATA_DIR=fs.mkdtempSync(path.join(os.tmpdir(),'iioi-test-'));
+const {handle}=require('../lib/service.cjs');
+test('admission, approval, enrollment and completion',()=>{
+ const call=(m,r,b={},t)=>handle(m,r,b,t);
+ let admin=call('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!'}).token;
+ assert.ok(admin);
+ process.env.DEMO_MODE='true';
+ assert.equal(call('POST','demo-login',{role:'admin'}).body.user.role,'admin');
+ assert.equal(call('POST','demo-login',{role:'student'}).body.user.role,'student');
+ process.env.DEMO_MODE='false';
+ assert.equal(call('POST','demo-login',{role:'admin'}).status,403);
+ delete process.env.DEMO_MODE;
+ assert.equal(call('POST','login',{email:'admin@iioi.demo',password:'DemoAdmin2026!',role:'student'}).status,401);
+ assert.equal(call('POST','login',{email:'student@iioi.demo',password:'DemoStudent2026!',role:'student'}).body.user.role,'student');
+ let a=call('POST','apply',{name:'Test Learner',father:'Test Father',mother:'Test Mother',email:'test@example.test',mobile:'01700000000',address:'Dhaka',background:'School',courseId:'quran-learning-tajweed'}).body;
+ assert.ok(a.id);assert.equal(call('GET','admin',{},null).status,401);
+ assert.equal(call('POST','admin/applications/'+a.id,{status:'Approved'},admin).body.status,'Approved');
+ let student=call('POST','login',{email:'student@iioi.demo',password:'DemoStudent2026!'}).token;
+ assert.equal(call('GET','learn/l0-0-0',{},student).body.title,'Introduction · 1');
+ assert.equal(call('GET','learn/l1-0-0',{},student).status,403);
+ call('POST','complete',{id:'l0-1-0'},student);call('POST','complete',{id:'l0-1-0'},student);
+ assert.equal(call('GET','me',{},student).body.completed.length,4);
+});
