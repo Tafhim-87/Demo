@@ -21,6 +21,13 @@ async function runUnsafe(req:NextRequest,{params}:{params:Promise<{path:string[]
 }
 async function run(req:NextRequest,context:{params:Promise<{path:string[]}>}){
  try{return await runUnsafe(req,context)}
- catch(error){console.error('IIOI API request failed',error);return NextResponse.json({error:'Server error. Check the server log.'},{status:500,headers:{'Cache-Control':'no-store'}})}
+ catch(error){
+  const {path}=await context.params;
+  console.error('IIOI API request failed',req.method,path.join('/'),error);
+  const detail=process.env.NODE_ENV==='development'&&error instanceof Error
+   ? 'Development error: '+error.message
+   : 'Server error. Check the server log.';
+  return NextResponse.json({error:detail},{status:500,headers:{'Cache-Control':'no-store'}})
+ }
 }
 export const GET=run;export const POST=run;export const PUT=run;export const DELETE=run;
