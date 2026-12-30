@@ -8,3 +8,93 @@
 .chatLauncher{position:fixed;right:24px;bottom:22px;z-index:4;display:flex;flex-direction:column;align-items:flex-end;gap:10px}.chatToggle{background:#087443;color:white!important;border:0;box-shadow:0 5px 20px #164b3840;border-radius:30px;padding:13px 18px;font-weight:700}.chatPanel{border:1px solid #d5e4da;border-radius:17px;background:white;box-shadow:0 10px 35px #183d2420;overflow:hidden;margin:12px 0;display:flex;flex-direction:column}.chatPanel.floating{width:min(380px,calc(100vw - 32px));max-height:min(600px,calc(100dvh - 105px));margin:0}.chatHeader{display:flex;gap:10px;align-items:center;background:#075b40;color:white;padding:15px}.chatHeader b,.chatHeader small{display:block}.chatHeader small{color:#d6e8dd;font-size:12px;margin-top:3px}.chatIcon{background:#ffffff20;border-radius:10px;padding:8px;display:grid;place-items:center}.chatClose{margin-left:auto;background:transparent;color:white;border:0;padding:5px}.chatMessages{padding:14px;overflow:auto;max-height:340px;min-height:90px;display:flex;flex-direction:column;gap:9px}.bubble{font-size:14px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 13px;border-radius:13px;max-width:90%}.bubble.assistant{background:#edf4ee;color:#214334;align-self:flex-start}.bubble.user{background:#087443;color:white;align-self:flex-end}.bubble button{display:flex;margin-top:8px;font-size:12px;padding:5px 8px}.suggestions{display:flex;flex-wrap:wrap;gap:6px}.suggestions button{font-size:12px;padding:6px 9px;border-radius:20px}.chatInput{display:flex;gap:7px;padding:10px 12px;border-top:1px solid #e0e9e2}.chatInput input{flex:1;min-width:0}.chatInput button{padding:9px}.chatNote{padding:0 13px 10px;color:#65776b;font-size:11px}.chatError{color:#9a3023;margin:0;padding:5px 12px;font-size:13px}@media(max-width:600px){.chatLauncher{right:12px;bottom:12px}}
 .sidebar .logoBrand{max-width:100%}.sidebar .logoBrand img{max-width:100%}
 .rolePicker{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 22px}.rolePicker button{justify-content:center;padding:13px;border:1px solid #d8e4dd;font-weight:650}.rolePicker button.chosen{border-color:#087443;background:#e6f3e9;color:#075c3a;box-shadow:inset 0 0 0 1px #087443}
+
+/* Public homepage motion */
+.heroIllustration{width:37%;max-width:430px;flex-shrink:0;transform-origin:center;transform:translateY(var(--scrub-y,0px)) rotate(var(--scrub-rotate,0deg)) scale(var(--scrub-scale,1));will-change:transform}
+.heroIllustration .heroart{display:block;width:100%;max-width:none}
+.motionEnabled .heroIllustration .heroart{animation:gentleFloat 5s ease-in-out infinite}
+.motionEnabled .heroPattern{background-position:var(--pattern-x,0px) 0}
+.scrollProgress{display:none}
+.motionEnabled .scrollProgress{display:block;position:fixed;top:0;left:0;right:0;height:3px;background:#d9b95f;transform:scaleX(var(--page-progress,0));transform-origin:left;z-index:10;pointer-events:none}
+.motionReveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.22,1,.36,1) var(--reveal-delay,0ms),transform .7s cubic-bezier(.22,1,.36,1) var(--reveal-delay,0ms)}
+.motionReveal.motionVisible,.motionReveal:focus-within{opacity:1;transform:translateY(0)}
+@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+html{scroll-padding-top:16px}
+@media(max-width:600px){.heroIllustration{display:none}}
+/* Lenis smooth scroll (recommended base styles) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+section[id],footer[id]{scroll-margin-top:20px}
+/* Hero SVG: layered parallax + stroke-draw entrance */
+.svgLayer{transform:translate3d(calc(var(--mx,0)*var(--depth,4px)),calc(var(--my,0)*var(--depth,4px)),0);will-change:transform}
+.svgArchFill{transform-box:fill-box;transform-origin:50% 100%;animation:svgArchIn 1s cubic-bezier(.22,1,.36,1) both}
+.svgArchPattern{animation:svgFadeIn 1.1s ease .25s both}
+.svgDrawLine{stroke-dasharray:1;stroke-dashoffset:1;animation:svgDrawLine 1.5s cubic-bezier(.65,0,.25,1) forwards}
+.svgDrawInner{animation-duration:1.25s;animation-delay:.3s}
+.svgDrawOuter{animation-duration:1.6s;animation-delay:.55s}
+.svgGlow{transform-box:fill-box;transform-origin:center;animation:svgGlowPulse 3.4s ease-in-out .4s infinite}
+.svgCrescent{fill-opacity:0;stroke-dasharray:1;stroke-dashoffset:1;animation:crescentIn 1.15s cubic-bezier(.65,0,.25,1) .8s forwards}
+.svgStar{transform-box:fill-box;transform-origin:center;animation:starIn .5s ease 1.6s both,starTwinkle 2.8s ease-in-out 2.1s infinite}
+.svgBook{transform-box:fill-box;transform-origin:center;animation:bookIn .7s cubic-bezier(.22,1,.36,1) 1s both}
+.svgBookFloat{transform-box:fill-box;transform-origin:center;animation:bookFloat 4.4s ease-in-out 1.8s infinite}
+.particle{opacity:0;animation:particleRise 3.6s ease-in-out infinite}
+.particle.p1{animation-delay:1.3s}.particle.p2{animation-delay:2s;animation-duration:4.4s}.particle.p3{animation-delay:2.7s;animation-duration:3.2s}.particle.p4{animation-delay:1.7s;animation-duration:4.8s}.particle.p5{animation-delay:3.1s;animation-duration:3.8s}.particle.p6{animation-delay:2.3s;animation-duration:4.1s}
+@keyframes svgDrawLine{to{stroke-dashoffset:0}}
+@keyframes svgArchIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes svgFadeIn{from{opacity:0}to{opacity:.4}}
+@keyframes svgGlowPulse{0%,100%{opacity:.1;transform:scale(1)}50%{opacity:.22;transform:scale(1.14)}}
+@keyframes crescentIn{0%{stroke-dashoffset:1;fill-opacity:0}70%{fill-opacity:0}100%{stroke-dashoffset:0;fill-opacity:1}}
+@keyframes starIn{from{opacity:0;transform:scale(.4) rotate(-30deg)}to{opacity:1;transform:scale(1) rotate(0deg)}}
+@keyframes starTwinkle{0%,100%{opacity:.65;transform:scale(.82) rotate(-8deg)}50%{opacity:1;transform:scale(1.18) rotate(10deg)}}
+@keyframes bookIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bookFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes particleRise{0%{opacity:0;transform:translateY(10px)}30%{opacity:.9}100%{opacity:0;transform:translateY(-44px)}}
+/* Hero scroll hint */
+.scrollHint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:2;width:44px;height:44px;border:1px solid #ffffff38;border-radius:50%;background:#ffffff0d;color:#e6c576;display:grid;place-items:center}
+.scrollHint svg{animation:hintBounce 1.9s ease-in-out infinite}
+.scrollHintChevron{stroke-dasharray:1;stroke-dashoffset:1;animation:svgDrawLine .8s ease 1.7s forwards}
+@keyframes hintBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+/* Journey path: draws itself as its section scrolls into view */
+.journeySvg{width:100%;height:auto;display:block;margin:4px 0 18px;overflow:visible}
+.journeyPathLine{stroke-dasharray:1}
+.motionEnabled .journeyPathLine{stroke-dashoffset:1;transition:stroke-dashoffset 1.9s cubic-bezier(.65,0,.25,1)}
+.motionEnabled .svgDrawVisible .journeyPathLine{stroke-dashoffset:0}
+.journeyNode{transform-box:fill-box;transform-origin:center}
+.motionEnabled .journeyNode{opacity:0;transform:scale(.3);transition:opacity .45s ease,transform .5s cubic-bezier(.34,1.56,.64,1)}
+.motionEnabled .svgDrawVisible .journeyNode{opacity:1;transform:scale(1)}
+.motionEnabled .journeyNode2{transition-delay:.8s}.motionEnabled .journeyNode3{transition-delay:1.3s}
+.journeyArrow{opacity:0;transition:opacity .4s ease 1.7s}
+.motionEnabled .svgDrawVisible .journeyArrow{opacity:1}
+/* Native scroll progress (JS var above is the fallback) */
+@supports (animation-timeline:scroll()){
+ .motionEnabled .scrollProgress{animation:scrollProgressGrow linear both;animation-timeline:scroll(root block)}
+}
+@keyframes scrollProgressGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* Scroll-scrubbed journey line/nodes in supporting browsers */
+@supports (animation-timeline:view()){
+ .motionEnabled .journeyPathLine{transition:none;animation:journeyDraw linear both;animation-timeline:view();animation-range:entry 5% entry 88%}
+ .motionEnabled .journeyNode{transition:none;animation:nodePop linear both;animation-timeline:view()}
+ .motionEnabled .journeyNode1{animation-range:entry 12% entry 38%}
+ .motionEnabled .journeyNode2{animation-range:entry 42% entry 68%}
+ .motionEnabled .journeyNode3{animation-range:entry 68% entry 94%}
+ .motionEnabled .journeyArrow{transition:none;animation:nodePop linear both;animation-timeline:view();animation-range:entry 82% entry 96%}
+}
+@keyframes journeyDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes nodePop{0%{opacity:0;transform:scale(.3)}14%,100%{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .motionHome *, .motionHome *::before,.motionHome *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .motionReveal{opacity:1!important;transform:none!important}
+ .heroIllustration{transform:none!important;will-change:auto}
+ .scrollProgress{display:none!important}
+ .svgDrawLine,.svgCrescent,.scrollHintChevron{stroke-dashoffset:0!important}
+ .svgCrescent{fill-opacity:1!important}
+ .svgArchFill,.svgArchPattern,.svgBook,.svgStar{opacity:1!important;animation:none!important}
+ .svgArchPattern{opacity:.4!important}
+ .journeyPathLine{stroke-dashoffset:0!important;transition:none!important}
+ .journeyNode,.journeyArrow{opacity:1!important;transform:none!important;transition:none!important}
+ .particle,.svgGlow{animation:none!important}
+ .svgGlow{opacity:.12!important}
+}

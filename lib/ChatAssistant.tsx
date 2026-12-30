@@ -27,7 +27,7 @@ export default function ChatAssistant({mode,onUse}:{mode:'public'|'admin',onUse?
  if(!config||mode==='public'&&!config.enabled)return null;
  const panel=<section className={'chatPanel '+(mode==='public'?'floating':'')} aria-label="IIOI chatbot">
   <div className="chatHeader"><span className="chatIcon"><Sparkles size={20}/></span><div><b>{mode==='admin'?'Message drafting assistant':'IIOI Learning Assistant'}</b><small>{config.provider==='openai'?'AI assistant':'Local demo assistant'}</small></div>{mode==='public'&&<button className="chatClose" onClick={()=>O(false)} aria-label="Close chat"><X size={18}/></button>}</div>
-  <div ref={list} className="chatMessages" aria-live="polite">
+  <div ref={list} className="chatMessages" data-lenis-prevent aria-live="polite">
    <div className="bubble assistant">{mode==='admin'?'Describe the notification you want to draft. Review it before saving a template.':config.welcome}</div>
    {messages.map((m,i)=><div key={i} className={'bubble '+m.role}>{m.content}{m.role==='assistant'&&mode==='admin'&&onUse&&<button onClick={()=>onUse(m.content)}>Use in template</button>}</div>)}
    {!messages.length&&<div className="suggestions">{(mode==='admin'?['Draft admission approval','Draft a course reminder']:['What courses are available?','How do I apply?','কোর্স ফি কত?']).map(x=><button key={x} onClick={()=>send(x)}>{x}</button>)}</div>}
